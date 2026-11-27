@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/sevm/mochi_modules/mochiws/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
